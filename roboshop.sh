@@ -1,6 +1,6 @@
 #!/bin/bash
 
-SG_ID="sg-0ed5a7a31b401c5c1"
+SG_ID="sg-080704b1b6c62ec5a"
 AMI_ID="ami-0220d79f3f480ecf5"
 DOMAIN_NAME="tzpc.site"
 DOMAIN_ZONE_ID="Z09672091YAIYC4ECS2IK"
