@@ -31,9 +31,9 @@ VALIDATE $? "Unzip Code"
 cd /app 
 mvn clean package 
 VALIDATE $? "Build Code"
-cp target/${SERVICE_NAME}-1.0.jar ${SERVICE_NAME}.jar 
+mv target/${SERVICE_NAME}-1.0.jar ${SERVICE_NAME}.jar 
 
-cp $CURRENT_DIR/${SERVICE_NAME}.service /etc/systemd/system/${SERVICE_NAME} &>>$LOGS_FILE
+cp $CURRENT_DIR/${SERVICE_NAME}.service /etc/systemd/system/${SERVICE_NAME}.service &>>$LOGS_FILE
 
 dnf install mysql -y 
 
